@@ -1,9 +1,10 @@
 import About from "./components/About";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
+import Project from "./components/Project";
 import Skills from "./components/Skills";
 
-const placeholders = ["project", "next", "contact"];
+const placeholders = ["next", "contact"];
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <Hero />
         <About />
         <Skills />
+        <Project />
         {placeholders.map((id) => (
           <section
             key={id}

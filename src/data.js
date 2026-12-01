@@ -40,7 +40,7 @@ export const skills = [
       "JavaScript",
       "Tailwind CSS",
       "HTML & CSS",
-      "Bootstrao",
+      "Bootstrap",
       "jQuery",
       "Zustand",
       "TanStack Router",
