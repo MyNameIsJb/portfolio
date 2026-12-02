@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ThemeToggle from "./ThemeToggle";
 import { profile } from "../data";
 
 const links = [
@@ -17,7 +18,7 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
         <a href="#top" className="text-lg font-bold tracking-tight text-white">
           {profile.initials}
-          <span className="text-blue-400"></span>
+          <span className="text-blue-400">.</span>
         </a>
 
         <ul className="hidden items-center gap-8 text-sm text-gray-400 md:flex">
@@ -33,15 +34,18 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <button
-          type="button"
-          onClick={() => setOpen((value) => !value)}
-          aria-label="Toggle menu"
-          aria-expanded={open}
-          className="rounded-lg border border-white/10 px-3 py-1.5 text-gray-300 md:hidden"
-        >
-          {open ? "✕" : "☰"}
-        </button>
+        <div className="flex items-center gap-3">
+          <ThemeToggle />
+          <button
+            type="button"
+            onClick={() => setOpen((value) => !value)}
+            aria-label="Toggle menu"
+            aria-expanded={open}
+            className="rounded-lg border border-white/10 px-3 py-1.5 text-gray-300 md:hidden"
+          >
+            {open ? "✕" : "☰"}
+          </button>
+        </div>
       </nav>
 
       {open && (

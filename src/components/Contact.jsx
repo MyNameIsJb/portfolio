@@ -14,7 +14,7 @@ export default function Contact() {
 
           <a
             href={`mailto:${profile.email}`}
-            className="mt-8 inline-block break-all rounded-lg bg-blue-600 px-6 py-3 text-sm font-medium text-white shadow-lg shadow-blue-600/25 transition-colors hover:bg-blue-500"
+            className="mt-8 inline-block break-all rounded-lg bg-blue-600 px-6 py-3 text-sm font-medium text-on-accent shadow-lg shadow-blue-600/25 transition-colors hover:bg-blue-500"
           >
             {profile.email}
           </a>

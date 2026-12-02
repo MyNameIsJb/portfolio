@@ -50,7 +50,7 @@ export default function Project() {
               href={project.live}
               target="_blank"
               rel="noreferrer"
-              className="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-medium text-white shadow-lg shadow-blue-600/25 transition-colors hover:bg-blue-500"
+              className="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-medium text-on-accent shadow-lg shadow-blue-600/25 transition-colors hover:bg-blue-500"
             >
               Live demo ↗
             </a>
