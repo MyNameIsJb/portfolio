@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from "motion/react";
-import Reveal from "./Reveal";
 import MiniBoard from "./MiniBoard";
+import Reveal from "./Reveal";
+import RotatingText from "./RotatingText";
 import { profile } from "../data";
 
 const container = {
@@ -25,6 +26,7 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 overflow-hidden"
       >
+        <div className="dot-grid absolute inset-0 opacity-[0.1]" />
         <div className="animate-float absolute -top-24 left-1/4 size-96 rounded-full bg-blue-600/20 blur-3xl" />
         <div className="animate-float-slow absolute right-0 top-40 size-96 rounded-full bg-indigo-500/15 blur-3xl" />
       </div>
@@ -49,6 +51,20 @@ export default function Hero() {
           >
             {profile.name}
           </motion.h1>
+
+          <motion.p
+            variants={item}
+            className="mt-4 text-xl font-semibold text-gray-200 sm:text-2xl"
+          >
+            I build <RotatingText words={profile.roles} />
+          </motion.p>
+
+          <motion.p
+            variants={item}
+            className="mt-3 bg-linear-to-r from-blue-400 to-indigo-400 bg-clip-text text-base font-medium text-transparent sm:text-lg"
+          >
+            {profile.tagline}
+          </motion.p>
 
           <motion.p
             variants={item}

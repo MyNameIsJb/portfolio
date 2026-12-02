@@ -1,5 +1,6 @@
 import { skills } from "../data";
 import Reveal from "./Reveal";
+import SpotlightCard from "./SpotlightCard";
 import Section from "./Section";
 
 export default function Skills() {
@@ -8,7 +9,7 @@ export default function Skills() {
       <div className="grid gap-5 sm:grid-cols-2">
         {skills.map((group, index) => (
           <Reveal key={group.title} delay={index * 0.08} className="h-full">
-            <div className="h-full rounded-2xl border border-white/10 bg-gray-900/60 p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-500/40">
+            <SpotlightCard className="h-full rounded-2xl border border-white/10 bg-gray-900/60 p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-500/40">
               <h3 className="font-semibold text-white">{group.title}</h3>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {group.items.map((item) => (
@@ -20,7 +21,7 @@ export default function Skills() {
                   </li>
                 ))}
               </ul>
-            </div>
+            </SpotlightCard>
           </Reveal>
         ))}
       </div>

@@ -1,5 +1,6 @@
 import { about } from "../data";
 import Reveal from "./Reveal";
+import SpotlightCard from "./SpotlightCard";
 import Section from "./Section";
 
 export default function About() {
@@ -25,10 +26,10 @@ export default function About() {
               delay={index * 0.1}
               className="h-full"
             >
-              <div className="h-full rounded-2xl border border-white/10 bg-gray-900/60 p-5 transition-colors hover:border-blue-500/40">
+              <SpotlightCard className="h-full rounded-2xl border border-white/10 bg-gray-900/60 p-5 transition-colors hover:border-blue-500/40">
                 <h3 className="font-semibold text-white">{highlight.title}</h3>
                 <p className="mt-1 text-sm text-gray-400">{highlight.text}</p>
-              </div>
+              </SpotlightCard>
             </Reveal>
           ))}
         </div>

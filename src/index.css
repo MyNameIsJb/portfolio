@@ -8,6 +8,7 @@
   --color-on-accent: #ffffff; /* text that sits on blue buttons, in both modes */
   --animate-float: float 8s ease-in-out infinite;
   --animate-float-slow: float 12s ease-in-out infinite;
+  --animate-marquee: marquee 30s linear infinite;
 
   @keyframes float {
     0%,
@@ -16,6 +17,15 @@
     }
     50% {
       transform: translateY(-18px);
+    }
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(50%);
     }
   }
 }
@@ -81,4 +91,19 @@ html.theme-transition *::after {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+.dot-grid {
+  background-image: radial-gradient(
+    circle,
+    var(--color-white) 1px,
+    transparent 1px
+  );
+  background-size: 26px 26px;
+  -webkit-mask-image: radial-gradient(
+    ellipse at center,
+    #000 0%,
+    transparent 70%
+  );
+  mask-image: radial-gradient(ellipse at center, #000 0%, transparent 70%);
 }

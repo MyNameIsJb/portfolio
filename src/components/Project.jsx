@@ -1,6 +1,8 @@
 import { useState } from "react";
 import Section from "./Section";
 import Reveal from "./Reveal";
+import SpotlightCard from "./SpotlightCard";
+import CountUp from "./CountUp";
 import { project } from "../data";
 
 function ProjectShot() {
@@ -70,7 +72,13 @@ export default function Project() {
                 key={stat.label}
                 className="rounded-xl border border-white/10 bg-gray-900/60 p-4"
               >
-                <p className="text-xl font-bold text-white">{stat.value}</p>
+                <p className="text-xl font-bold text-white">
+                  {typeof stat.value === "number" ? (
+                    <CountUp value={stat.value} />
+                  ) : (
+                    stat.value
+                  )}
+                </p>
                 <p className="mt-0.5 text-xs text-gray-400">{stat.label}</p>
               </div>
             ))}
@@ -144,7 +152,7 @@ export default function Project() {
               delay={index * 0.08}
               className="h-full"
             >
-              <div className="h-full rounded-2xl border border-white/10 bg-gray-900/60 p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-500/40">
+              <SpotlightCard className="h-full rounded-2xl border border-white/10 bg-gray-900/60 p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-500/40">
                 <span className="font-mono text-sm text-blue-400">
                   {String(index + 1).padStart(2, "0")}
                 </span>
@@ -154,7 +162,7 @@ export default function Project() {
                 <p className="mt-2 text-sm leading-relaxed text-gray-400">
                   {challenge.text}
                 </p>
-              </div>
+              </SpotlightCard>
             </Reveal>
           ))}
         </div>

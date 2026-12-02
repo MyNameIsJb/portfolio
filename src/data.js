@@ -2,6 +2,7 @@ export const profile = {
   name: "Jan Bernard Evangelista",
   initials: "JB",
   badge: "Full-Stack Developer · PHP & MERN",
+  roles: ["real-time apps", "REST APIs", "dashboard", "MVC back ends"],
   tagline: "From pure-PHP MVC at work to real-time MERN apps of my own.",
   intro:
     "I work as a PHP developer on applications built with a pure MVC pattern and no framework. On my own time I build with the MERN stack, and my latest project, Ambag PM, is a real-time project board I designed, built, tested and deployed end to end",
@@ -83,7 +84,7 @@ export const project = {
   login: "https://ambagpm.vercel.app/login",
   repo: "https://github.com/MyNameIsJb/PROJECT-MANAGEMENT-PLATFORM",
   stats: [
-    { value: "17", label: "API tests" },
+    { value: 17, label: "API tests" },
     { value: "Live", label: "Socket.IO sync" },
     { value: "Solo", label: "Design to deploy" },
   ],
@@ -150,4 +151,18 @@ export const next = [
     title: "Comments counts",
     text: "Show the number of comments on each card so busy tasks stand out",
   },
+];
+
+export const marquee = [
+  "React",
+  "Node.js",
+  "Express",
+  "MongoDB",
+  "TypeScript",
+  "Tailwind CSS",
+  "Socket.IO",
+  "PHP",
+  "MySQL",
+  "Vitest",
+  "Git",
 ];
