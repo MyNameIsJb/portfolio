@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from "motion/react";
 import MiniBoard from "./MiniBoard";
 import Reveal from "./Reveal";
-import RotatingText from "./RotatingText";
+import TypingText from "./TypingText";
 import { profile } from "../data";
 
 const container = {
@@ -56,7 +56,7 @@ export default function Hero() {
             variants={item}
             className="mt-4 text-xl font-semibold text-gray-200 sm:text-2xl"
           >
-            I build <RotatingText words={profile.roles} />
+            I build <TypingText words={profile.roles} />
           </motion.p>
 
           <motion.p
