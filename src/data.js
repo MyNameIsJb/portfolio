@@ -13,7 +13,7 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    "At work I build PHP applications in a pure MVC structure, without a framework, using HTML, Bootstrap and JQuery on the front end and MySQL for the data. Working without a framework means I know what a framework is doing for you: routing, request handling and project structure.",
+    "At work I build PHP applications in a pure MVC structure, without a framework, using HTML, Bootstrap and jQuery on the front end and MySQL for the data. Working without a framework means I know what a framework is doing for you: routing, request handling and project structure.",
     "Outside work I have been building with the MERN stack. Ambag PM taught me the parts tutorials tend to skip: permissions, real-time updates, testing and getting an app live.",
   ],
   highlights: [
@@ -77,7 +77,7 @@ export const skills = [
 
 export const project = {
   name: "Ambag PM",
-  tagline: "A real-time project board where every contributions counts.",
+  tagline: "A real-time project board where every contribution counts.",
   description:
     "Ambag is Tagalog for contribution. Ambag PM is a kanban-style project manager where teams plan work together: create a project, invite people by email, and move tasks across the board while everyone sees the changes live. I designed, built, tested and deployed it on my own.",
   live: "https://ambagpm.vercel.app/",
@@ -92,7 +92,7 @@ export const project = {
     "Kanban board with drag and drop that is saved on the server",
     "Owner and member roles, with permissions enforced by the API",
     "Invite people by email, remove them, or leave a project",
-    "Assigness, priorities, due dates with overdue badges, and comments",
+    "Assignees, priorities, due dates with overdue badges, and comments",
     "Search and filters by text, assignee, priority and overdue",
     "Live updates for tasks, comments, invites and removals",
     "Input validation, rate-limited login and security headers",
@@ -121,7 +121,7 @@ export const project = {
   challenges: [
     {
       title: "Live updates racing the API reply",
-      text: "When someone created a task, the socket broadcast could arrive before the HTTP response, so the card showed up twice until a refresh. I made the store updates idempotent by matching items on their id, so the order messages arrive in no longer matters.",
+      text: "When someone created a task, the socket broadcast could arrive before the HTTP response, so the card showed up twice until a refresh. I made the store updates idempotent by matching items on their id, so the order in which messages arrive no longer matters.",
     },
     {
       title: "Keeping drag-and-drop order consistent",
@@ -148,7 +148,7 @@ export const next = [
     text: "See who is looking at a board right now.",
   },
   {
-    title: "Comments counts",
+    title: "Comment counts",
     text: "Show the number of comments on each card so busy tasks stand out",
   },
 ];
